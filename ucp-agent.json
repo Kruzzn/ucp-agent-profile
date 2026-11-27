@@ -1,0 +1,14 @@
+{
+  "@context": "https://ucp.dev/2026-08-25/specification/overview/",
+  "ucp": {
+    "version": "2026-08-25",
+    "services": {},
+    "capabilities": {},
+    "payment_handlers": {}
+  },
+  "agent": {
+    "name": "RT",
+    "url": "https://example.com",
+    "description": "agent"
+  }
+}
